@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">MedidasBicicleta</string>
+
+    <string name="titulo_inicio">Easy Gym</string>
+    <string name="subtitulo_inicio">Es el momento.</string>
+    <string name="texto_inicio">La posición en la práctica de ciclo indoor es fundamental, no solo para un buen rendimiento, también para evitar lesiones y dolores no deseados. Sigue los pasos que te proponemos y disfruta de esta combinación de música y bicicleta.</string>
+    <string name="titulo_menu">Ciclo indoor</string>
+    <string name="subtitulo_menu">Ajuste correcto de la bicicleta: altura, retraso del sillín y altura del manillar.</string>
+    <string name="texto_medidas">Estando de pie sin calzado, apoyado en una pared, situe un objeto entre las dos piernas como si fuera un sillín y mida los centímetros que hay desde la parte superior de este objeto hasta el suelo. Estriba las medidas y pulse guardar.</string>
+    <string name="medida_antebrazo">Medida Antebrazo</string>
+    <string name="_80_cm">80 cm</string>
+    <string name="str_guardar_btn">GUARDAR</string>
+    <string name="medida_brazo">Medida Brazo</string>
+    <string name="imagen_de_brazo">Imagen de brazo</string>
+    <string name="medida_entrepierna">Medida Entrepierna</string>
+    <string name="imagen_de_entrepierna">Imagen de entrepierna</string>
+    <string name="tomar_medidas">Tomar medidas</string>
+    <string name="antebrazo">Antebrazo</string>
+    <string name="brazo">Brazo</string>
+    <string name="pierna">Pierna</string>
+    <string name="muslo">Muslo</string>
+    <string name="tronco">Tronco</string>
+    <string name="entrepierna">Entrepierna</string>
+    <string name="blueprint_entrepierna">Blueprint entrepierna</string>
+    <string name="blueprint_tronco">Blueprint tronco</string>
+    <string name="blueprint_muslo">Blueprint muslo</string>
+    <string name="blueprint_pierna">Blueprint pierna</string>
+    <string name="blueprint_brazo">Blueprint brazo</string>
+    <string name="blueprint_antebrazo">Blueprint antebrazo</string>
+    <string name="tabla_entrpierna">Entrpierna:</string>
+    <string name="tabla_tronco">Tronco:</string>
+    <string name="tabla_muslo">Muslo:</string>
+    <string name="tabla_pierna">Pierna:</string>
+    <string name="tabla_brazo">Brazo:</string>
+    <string name="tabla_antebrazo">Antebrazo:</string>
+    <string name="ver_resultados">Ver resultados</string>
+    <string name="medida_tronco">Medida Tronco</string>
+    <string name="medida_pierna">Medida Pierna</string>
+    <string name="medida_muslo">Medida Muslo</string>
+    <string name="volver_menu">VOLVER</string>
+    <string name="borrar_valores">BORRAR VALORES</string>
+</resources>

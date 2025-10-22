@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue_print"
+    android:gravity="top">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTituloEntrepierna"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="16dp"
+        android:text="@string/medida_entrepierna"
+        android:textSize="24sp"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:textStyle="bold"/>
+
+    <!-- Imagen central -->
+    <ImageView
+        android:id="@+id/imgFigura"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:src="@drawable/bc_entrepierna"
+        android:contentDescription="@string/medida_entrepierna"
+        android:layout_gravity="center"/>
+
+    <!-- Instrucciones -->
+    <TextView
+        android:id="@+id/tvInstrucciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/texto_medidas"
+        android:textColor="@android:color/white"
+        android:textAlignment="center"
+        android:textSize="16sp"
+        android:layout_margin="16dp"/>
+
+    <TextView
+        android:id="@+id/tvCm_entrepierna"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/_80_cm"
+        android:textColor="@android:color/white"
+        android:textAlignment="center"
+        android:textSize="24sp"
+        android:layout_margin="16dp"/>
+
+    <SeekBar
+        android:id="@+id/seekBar_entrepierna"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="120"
+        android:progress="78"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnGuardar_entrepierna"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/str_guardar_btn"
+            android:layout_weight="1"
+            android:backgroundTint="@color/naranja"
+            android:textColor="@android:color/white"
+            android:background="@drawable/btn_main_activity"
+            android:paddingVertical="12dp"
+            android:layout_margin="16dp"/>
+        <Button
+            android:id="@+id/btnVolverMenu"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/verde_azulado"
+            android:text="@string/volver_menu"
+            android:layout_margin="16dp"
+            android:background="@drawable/btn_main_activity"
+            android:textColor="@android:color/white"
+            android:paddingVertical="12dp"/>
+    </LinearLayout>
+</LinearLayout>
